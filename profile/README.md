@@ -43,7 +43,6 @@ Statistics exclude demonstration vendors. Active records are counted by registry
 [![Forks](https://img.shields.io/github/forks/openauthcert/OpenAuthCert)](https://github.com/openauthcert/OpenAuthCert/forks)
 [![Contributors](https://img.shields.io/github/contributors/openauthcert/OpenAuthCert)](https://github.com/openauthcert/OpenAuthCert/graphs/contributors)
 [![Issues](https://img.shields.io/github/issues/openauthcert/OpenAuthCert)](https://github.com/openauthcert/OpenAuthCert/issues)
-[![Release](https://img.shields.io/github/v/release/openauthcert/OpenAuthCert)](https://github.com/openauthcert/OpenAuthCert/releases)
 [![License](https://img.shields.io/github/license/openauthcert/OpenAuthCert)](https://github.com/openauthcert/OpenAuthCert/blob/main/LICENSE)
 
 [![CI](https://github.com/openauthcert/OpenAuthCert/actions/workflows/ci.yml/badge.svg)](https://github.com/openauthcert/OpenAuthCert/actions/workflows/ci.yml)
