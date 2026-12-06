@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 const root = process.argv[2] || 'source';
 const read = p => JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const walk = p => fs.readdirSync(p,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(p,e.name)):[path.join(p,e.name)]);
@@ -13,6 +14,11 @@ const state = read('registry/evidence/probe-state.json');
 const outcomes = active.map(b=>state[b.vendor+'/'+b.application+'/'+b.version]?.lastResult || 'unrecorded');
 const count = x=>outcomes.filter(y=>y===x).length;
 const stats = {registeredVendors:real.size,certifiedProducts:new Set(active.map(b=>b.vendor+'/'+b.application)).size,activeCertifications:active.length,expiredCertifications:expired.length,revokedCertifications:badges.filter(b=>b.status==='revoked').length,pendingCertifications:badges.filter(b=>b.status==='pending').length,verification:{pass:count('pass'),fail:count('fail'),skip:count('skip'),other:outcomes.filter(x=>!['pass','fail','skip'].includes(x)).length}};
+const registryDate = execFileSync('git',['-C',root,'log','-1','--format=%cI','--','registry/badge-registry','registry/vendor-registry'],{encoding:'utf8'}).trim();
+stats.lastRegistryUpdate = registryDate ? registryDate.slice(0,10) : 'Not available';
+stats.lastComplianceCheck = Object.entries(state).filter(([key,v])=>real.has(key.split('/')[0]) && v.lastResult!=='skip' && Number.isFinite(Date.parse(v.lastChecked))).map(([,v])=>new Date(v.lastChecked).toISOString()).sort().at(-1)?.slice(0,10) || 'Not yet checked';
+const schemas = fs.readdirSync(path.join(root,'specs/badge-spec')).filter(n=>/^schema-v\d+\.json$/.test(n)).sort((a,b)=>Number(a.match(/\d+/)[0])-Number(b.match(/\d+/)[0]));
+stats.specificationVersion = String(read('specs/badge-spec/'+schemas.at(-1)).properties.spec_version.const);
 fs.mkdirSync('assets',{recursive:true});fs.mkdirSync('data',{recursive:true});
 fs.writeFileSync('data/stats.json',JSON.stringify(stats,null,2)+'\n');
 function render(title,items,file){
