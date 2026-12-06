@@ -8,9 +8,17 @@ const vendors = read('registry/vendor-registry/vendors.json').vendors;
 const real = new Set(vendors.filter(v=>v.example!==true).map(v=>v.id));
 const badges = walk(path.join(root,'registry/badge-registry')).filter(p=>p.endsWith('.json')).map(p=>JSON.parse(fs.readFileSync(p,'utf8'))).filter(b=>real.has(b.vendor));
 const now = Date.now();
-const active = badges.filter(b=>b.status==='certified' && Date.parse(b.expires_at)>now);
+// Active = certified AND carrying a signature AND unexpired. The signature
+// presence check keeps an unsigned (pending-shaped) document from ever
+// counting as active even if mislabeled; full cryptographic verification
+// stays with the source repo's own validate workflow.
+const active = badges.filter(b=>b.status==='certified' && typeof b.digital_signature==='string' && b.digital_signature.length>0 && Date.parse(b.expires_at)>now);
 const expired = badges.filter(b=>b.status==='expired'||(b.status==='certified'&&Date.parse(b.expires_at)<=now));
-const state = read('registry/evidence/probe-state.json');
+// Probe state lives on the evidence-data BRANCH of the source repo (main
+// deliberately carries none); the workflow materializes it when the branch
+// exists. Missing file = no checks recorded yet.
+let state = {};
+try { state = read('registry/evidence/probe-state.json'); } catch { /* not yet recorded */ }
 const outcomes = active.map(b=>state[b.vendor+'/'+b.application+'/'+b.version]?.lastResult || 'unrecorded');
 const count = x=>outcomes.filter(y=>y===x).length;
 const stats = {registeredVendors:real.size,certifiedProducts:new Set(active.map(b=>b.vendor+'/'+b.application)).size,activeCertifications:active.length,expiredCertifications:expired.length,revokedCertifications:badges.filter(b=>b.status==='revoked').length,pendingCertifications:badges.filter(b=>b.status==='pending').length,verification:{pass:count('pass'),fail:count('fail'),skip:count('skip'),other:outcomes.filter(x=>!['pass','fail','skip'].includes(x)).length}};
