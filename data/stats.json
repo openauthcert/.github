@@ -1,0 +1,14 @@
+{
+  "registeredVendors": 0,
+  "certifiedProducts": 0,
+  "activeCertifications": 0,
+  "expiredCertifications": 0,
+  "revokedCertifications": 0,
+  "pendingCertifications": 0,
+  "verification": {
+    "pass": 0,
+    "fail": 0,
+    "skip": 0,
+    "other": 0
+  }
+}
