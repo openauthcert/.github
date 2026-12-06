@@ -19,6 +19,38 @@
 
 OACI is an independent open-source initiative challenging the SSO tax through transparent certification of accessible identity capabilities.
 
+We bridge the gap between open identity standards, security accessibility, and independently verifiable certification. While established certification programs focus on protocol conformance and interoperability, OACI focuses on whether essential identity capabilities are available without artificial commercial barriers.
+
+Our mission is to make open authentication not only technically possible, but accessible to everyone and independently verifiable.
+
+## 🌐 Open Identity Accessibility Certification
+
+| Question | Focus |
+|---|---|
+| Does the implementation conform to the protocol? | Protocol conformance and interoperability |
+| Can users access the capability without an identity paywall? | OACI accessibility certification |
+| Can the certification be independently verified? | Signed public records and published evidence |
+| Does the product continue to meet the criteria? | Recurring monitoring where applicable |
+
+OACI evaluates access to LDAP, OpenID Connect (OIDC), and SAML under its published certification criteria, including availability in free offerings where required. It does not replace protocol conformance testing, security audits, or accredited product certification.
+
+## 🏛️ The wider identity ecosystem
+
+OACI complements existing standards, certification programs, and security advocacy initiatives:
+
+| Initiative | Complementary focus |
+|---|---|
+| [OpenID Foundation](https://openid.net/certification/) | OpenID protocol conformance and interoperability |
+| [Kantara Initiative](https://kantarainitiative.org/) | Identity assurance and trust frameworks |
+| [FIDO Alliance](https://fidoalliance.org/certification/) | Authentication technology certification |
+| [SSO.tax](https://sso.tax/) | Community transparency around SSO pricing |
+| [Friends of SSO](https://ssotax.org/friends-of-sso) | Recognition of accessible SSO offerings |
+| [CISA Secure by Design](https://www.cisa.gov/securebydesign) | Security capabilities available by default |
+
+CISA's [Secure by Design Pledge](https://www.cisa.gov/securebydesign/pledge) promotes standards-based SSO in baseline product offerings. OACI shares the underlying principle that essential security capabilities should not be treated as premium add-ons, while applying its own certification criteria. A baseline paid offering and a free tier are not necessarily equivalent.
+
+These references describe complementary work, not formal partnerships, endorsements, or accreditation.
+
 ## 📊 Public transparency dashboard
 
 <img src="../assets/certification-stats.svg" alt="Certification registry statistics" width="720">
@@ -54,6 +86,14 @@ Statistics exclude demonstration vendors. Active records are counted by registry
 ## ⚖️ Independence by design
 
 Financial support sustains the initiative. It does not purchase trust.
+
+Our approach is grounded in transparent criteria, reproducible evidence, publicly verifiable records, and separation of financial support from certification decisions.
+
+### Governance development priorities
+
+As the initiative matures, proposed priorities include formal certification and evidence policies, conflict-of-interest safeguards, appeals and dispute handling, independent advisory participation, and assessment of appropriate legal and accreditation frameworks (including ISO/IEC 17065 where applicable).
+
+These are development objectives, not claims of existing accreditation, nonprofit registration, or formal institutional recognition.
 
 ## 🤝 Get involved
 
