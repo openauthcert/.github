@@ -49,6 +49,8 @@ Statistics exclude demonstration vendors. Active records are counted by registry
 [![Registry validation](https://github.com/openauthcert/OpenAuthCert/actions/workflows/validate-badges.yml/badge.svg)](https://github.com/openauthcert/OpenAuthCert/actions/workflows/validate-badges.yml)
 [![Compliance monitoring](https://github.com/openauthcert/OpenAuthCert/actions/workflows/probe-compliance.yml/badge.svg)](https://github.com/openauthcert/OpenAuthCert/actions/workflows/probe-compliance.yml)
 
+![Last registry update](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fopenauthcert%2F.github%2Fmain%2Fdata%2Fstats.json&query=%24.lastRegistryUpdate&label=Last%20registry%20update&color=4F46E5) ![Last compliance check](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fopenauthcert%2F.github%2Fmain%2Fdata%2Fstats.json&query=%24.lastComplianceCheck&label=Last%20compliance%20check&color=4F46E5) ![Specification version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fopenauthcert%2F.github%2Fmain%2Fdata%2Fstats.json&query=%24.specificationVersion&label=Specification%20version&color=4F46E5)
+
 ## ⚖️ Independence by design
 
 Financial support sustains the initiative. It does not purchase trust.
