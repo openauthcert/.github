@@ -20,6 +20,7 @@ jobs:
           repository: openauthcert/OpenAuthCert
           ref: main
           path: source
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
