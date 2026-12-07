@@ -89,11 +89,26 @@ Financial support sustains the initiative. It does not purchase trust.
 
 Our approach is grounded in transparent criteria, reproducible evidence, publicly verifiable records, and separation of financial support from certification decisions.
 
-### Governance development priorities
+### Governance and independence
 
-As the initiative matures, proposed priorities include formal certification and evidence policies, conflict-of-interest safeguards, appeals and dispute handling, independent advisory participation, and assessment of appropriate legal and accreditation frameworks (including ISO/IEC 17065 where applicable).
+The initiative publishes its governance framework and policy proposals for transparent review:
 
-These are development objectives, not claims of existing accreditation, nonprofit registration, or formal institutional recognition.
+- [Governance and appeals](../governance/GOVERNANCE.md)
+- [Certification independence](../governance/INDEPENDENCE_POLICY.md)
+- [Conflict of interest](../governance/CONFLICT_OF_INTEREST.md)
+- [Technical advisory board charter](../governance/ADVISORY_BOARD_CHARTER.md)
+
+The planned OpenAuthCert Foundation is pending legal registration. The advisory board is not yet constituted. Publication of policy drafts does not imply formal accreditation, institutional recognition or legal registration.
+
+## Strategic direction — 2027
+
+Our proposed [Strategic Master Plan](../strategy/STRATEGIC_MASTER_PLAN_2027.md) and [Ecosystem Roadmap](../strategy/ECOSYSTEM_ROADMAP.md) outline governance development, technical collaboration, reproducible interoperability testing, institutional dialogue and public reporting. Targets are aspirations, not commitments or forecasts.
+
+## Partnerships and sponsorship
+
+We welcome interest in technical, community, institutional and infrastructure collaboration. Explore the proposed [partnership program](../partnerships/README.md), [prospectus](../partnerships/PARTNERSHIP_PROSPECTUS.md) and [confirmed partner registry](../partnerships/PARTNERS.md). Only mutually confirmed and approved relationships are listed; references to other initiatives above are not partnership claims.
+
+Support the initiative through [GitHub Sponsors](https://github.com/sponsors/openauthcert). Financial support never purchases certification or preferential treatment. See the proposed [sponsorship policy](../sponsorship/SPONSORSHIP_POLICY.md), [brand usage guidelines](../branding/BRAND_USAGE_GUIDELINES.md) and [official badge usage policy](https://openauthcert.org/docs/badge-usage).
 
 ## 🤝 Get involved
 
