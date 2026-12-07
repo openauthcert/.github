@@ -92,14 +92,14 @@ Our approach is grounded in transparent criteria, reproducible evidence, publicl
 
 ### Governance and independence
 
-The initiative publishes its governance framework and policy proposals for transparent review:
+The initiative publishes its approved governance, independence and conflict policies and advisory board charter:
 
 - [Governance and appeals](https://docs.openauthcert.org/governance/GOVERNANCE)
 - [Certification independence](https://docs.openauthcert.org/governance/INDEPENDENCE_POLICY)
 - [Conflict of interest](https://docs.openauthcert.org/governance/CONFLICT_OF_INTEREST)
 - [Technical advisory board charter](https://docs.openauthcert.org/governance/ADVISORY_BOARD_CHARTER)
 
-The planned OpenAuthCert Foundation is pending legal registration. The advisory board is not yet constituted. Publication of policy drafts does not imply formal accreditation, institutional recognition or legal registration.
+The planned OpenAuthCert Foundation is pending legal registration. The advisory board is not yet constituted. Policy approval does not imply formal accreditation, institutional recognition or legal registration.
 
 ## Strategic direction — 2027
 
