@@ -7,6 +7,7 @@
 **Open identity. Open standards. Uncompromised trust.**
 
 [![Website](https://img.shields.io/badge/Website-openauthcert.org-4F46E5?style=for-the-badge)](https://openauthcert.org)
+[![Documentation](https://img.shields.io/badge/Documentation-docs.openauthcert.org-0EA5E9?style=for-the-badge)](https://docs.openauthcert.org/)
 [![Sponsor](https://img.shields.io/badge/Sponsor-OACI-EA4AAA?style=for-the-badge&logo=githubsponsors)](https://github.com/sponsors/openauthcert)
 
 ![LDAP](https://img.shields.io/badge/LDAP-Open%20standard-4F46E5)
@@ -93,22 +94,22 @@ Our approach is grounded in transparent criteria, reproducible evidence, publicl
 
 The initiative publishes its governance framework and policy proposals for transparent review:
 
-- [Governance and appeals](../governance/GOVERNANCE.md)
-- [Certification independence](../governance/INDEPENDENCE_POLICY.md)
-- [Conflict of interest](../governance/CONFLICT_OF_INTEREST.md)
-- [Technical advisory board charter](../governance/ADVISORY_BOARD_CHARTER.md)
+- [Governance and appeals](https://docs.openauthcert.org/governance/GOVERNANCE)
+- [Certification independence](https://docs.openauthcert.org/governance/INDEPENDENCE_POLICY)
+- [Conflict of interest](https://docs.openauthcert.org/governance/CONFLICT_OF_INTEREST)
+- [Technical advisory board charter](https://docs.openauthcert.org/governance/ADVISORY_BOARD_CHARTER)
 
 The planned OpenAuthCert Foundation is pending legal registration. The advisory board is not yet constituted. Publication of policy drafts does not imply formal accreditation, institutional recognition or legal registration.
 
 ## Strategic direction — 2027
 
-Our proposed [Strategic Master Plan](../strategy/STRATEGIC_MASTER_PLAN_2027.md) and [Ecosystem Roadmap](../strategy/ECOSYSTEM_ROADMAP.md) outline governance development, technical collaboration, reproducible interoperability testing, institutional dialogue and public reporting. Targets are aspirations, not commitments or forecasts.
+Our proposed [Strategic Master Plan](https://docs.openauthcert.org/strategy/STRATEGIC_MASTER_PLAN_2027) and [Ecosystem Roadmap](https://docs.openauthcert.org/strategy/ECOSYSTEM_ROADMAP) outline governance development, technical collaboration, reproducible interoperability testing, institutional dialogue and public reporting. Targets are aspirations, not commitments or forecasts.
 
 ## Partnerships and sponsorship
 
-We welcome interest in technical, community, institutional and infrastructure collaboration. Explore the proposed [partnership program](../partnerships/README.md), [prospectus](../partnerships/PARTNERSHIP_PROSPECTUS.md) and [confirmed partner registry](../partnerships/PARTNERS.md). Only mutually confirmed and approved relationships are listed; references to other initiatives above are not partnership claims.
+We welcome interest in technical, community, institutional and infrastructure collaboration. Explore the proposed [partnership program](https://docs.openauthcert.org/partnerships/README), [prospectus](https://docs.openauthcert.org/partnerships/PARTNERSHIP_PROSPECTUS) and [confirmed partner registry](https://docs.openauthcert.org/partnerships/PARTNERS). Only mutually confirmed and approved relationships are listed; references to other initiatives above are not partnership claims.
 
-Support the initiative through [GitHub Sponsors](https://github.com/sponsors/openauthcert). Financial support never purchases certification or preferential treatment. See the proposed [sponsorship policy](../sponsorship/SPONSORSHIP_POLICY.md), [brand usage guidelines](../branding/BRAND_USAGE_GUIDELINES.md) and [official badge usage policy](https://openauthcert.org/docs/badge-usage).
+Support the initiative through [GitHub Sponsors](https://github.com/sponsors/openauthcert). Financial support never purchases certification or preferential treatment. See the proposed [sponsorship policy](https://docs.openauthcert.org/sponsorship/SPONSORSHIP_POLICY), [brand usage guidelines](https://docs.openauthcert.org/branding/BRAND_USAGE_GUIDELINES) and [official badge usage policy](https://docs.openauthcert.org/docs/badge-usage).
 
 ## 🤝 Get involved
 
