@@ -1,7 +1,7 @@
 {
-  "registeredVendors": 0,
-  "certifiedProducts": 0,
-  "activeCertifications": 0,
+  "registeredVendors": 5,
+  "certifiedProducts": 8,
+  "activeCertifications": 8,
   "expiredCertifications": 0,
   "revokedCertifications": 0,
   "pendingCertifications": 0,
@@ -9,9 +9,9 @@
     "pass": 0,
     "fail": 0,
     "skip": 0,
-    "other": 0
+    "other": 8
   },
-  "lastRegistryUpdate": "2026-12-06",
+  "lastRegistryUpdate": "2026-12-07",
   "lastComplianceCheck": "Not yet checked",
   "specificationVersion": "2"
 }
