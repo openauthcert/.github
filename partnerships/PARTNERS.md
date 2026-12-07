@@ -1,7 +1,5 @@
-# Confirmed partners
+# PARTNERS
 
-No confirmed partnerships are recorded at initialization.
+This document is maintained on the official OpenAuthCert documentation portal.
 
-Only mutually confirmed and approved collaborations may be listed. Record organization name, official URL, category, approved scope, confirmation date, status and last review date. Publish only consented information; omit private contacts, negotiation details and confidential terms.
-
-Partnership is not certification, accreditation or endorsement. Prospective organizations are not listed here.
+[Read the current document](https://docs.openauthcert.org/partnerships/PARTNERS).
