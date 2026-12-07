@@ -113,6 +113,8 @@ Support the initiative through [GitHub Sponsors](https://github.com/sponsors/ope
 
 ## 🤝 Get involved
 
-[Explore the project](https://github.com/openauthcert/OpenAuthCert) · [Contribute](https://github.com/openauthcert/OpenAuthCert/blob/main/CONTRIBUTING.md) · [Sponsor OACI](https://github.com/sponsors/openauthcert)
+For collaboration inquiries, see the [proposed partnership program](https://docs.openauthcert.org/partnerships/README). Do not publish confidential information in public issues.
+
+[Explore the project](https://github.com/openauthcert/OpenAuthCert) · [Contribute](https://docs.openauthcert.org/contribute/) · [Sponsor OACI](https://github.com/sponsors/openauthcert)
 
 **Security without compromise. Identity without barriers. Trust without influence.**
