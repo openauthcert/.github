@@ -8,8 +8,8 @@
   "verification": {
     "pass": 0,
     "fail": 0,
-    "skip": 0,
-    "other": 8
+    "skip": 8,
+    "other": 0
   },
   "lastRegistryUpdate": "2026-12-07",
   "lastComplianceCheck": "Not yet checked",
